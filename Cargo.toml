@@ -1,9 +1,13 @@
 [package]
-name = "polyseed"
+name = "polyseed-mirror"
 version = "0.1.0"
-description = "Rust implementation of Polyseed"
+description = "Rust implementation of Polyseed.  Mirror of polyseed from https://github.com/monero-oxide/monero-wallet-util for downstream crate-publishing purposes until monero-oxide publishes it; use the monero-oxide crate once it is available."
 license = "MIT"
-repository = "https://github.com/monero-oxide/monero-wallet-util/tree/main/polyseed"
+repository = "https://github.com/ManyMath/polyseed-mirror"
+homepage = "https://github.com/ManyMath/polyseed-mirror"
+readme = "README.md"
+keywords = ["monero", "polyseed", "seed", "mnemonic"]
+categories = ["cryptography::cryptocurrencies", "no-std"]
 authors = ["Luke Parker <lukeparker5132@gmail.com>"]
 edition = "2021"
 rust-version = "1.73"
@@ -12,8 +16,8 @@ rust-version = "1.73"
 all-features = true
 rustdoc-args = ["--cfg", "docsrs"]
 
-[lints]
-workspace = true
+[lib]
+name = "polyseed"
 
 [dependencies]
 std-shims = { version = "0.1.4", default-features = false }
