@@ -7,7 +7,9 @@ monero-oxide's Rust implementation of
 `polyseed` on crates.io is a placeholder. This crate publishes the source from
 `monero-wallet-util` at
 [`011f90d7`](https://github.com/monero-oxide/monero-wallet-util/tree/011f90d73f79bd96cc29f524e3a55d2cf9a5d7b1/polyseed)
-so that crates depending on it can be published. `src/` is unchanged. Use the
+so that crates depending on it can be published. `src/` is unchanged. The
+manifest adds zeroize's `alloc` feature, which the crate needs to build
+without `std`, and states the MSRV the source needs, 1.80. Use the
 monero-oxide crate once it is available.
 
 ## Usage
